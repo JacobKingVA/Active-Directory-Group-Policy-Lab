@@ -4,7 +4,7 @@ This repository contains steps on how I set up a home lab running Active Directo
 
 ## Diagram
 
-![Diagram](active_directory_diagram.jpg)
+<img width="1131" height="669" alt="image" src="https://github.com/user-attachments/assets/fd5f6378-b145-49bf-89d0-c79a8aa3c006" />
 
 ## Summary
 
@@ -40,7 +40,6 @@ Using Oracle VirtualBox, Windows Server 2019, and Windows 10, I created a virtua
 ##  Screenshots
 
 <img width="800" height="403" alt="image" src="https://github.com/user-attachments/assets/fa11604d-3db0-413a-b108-bc99eff672ac" />
-<img width="800" height="167" alt="image" src="https://github.com/user-attachments/assets/b66581ad-ece1-4118-a1bc-57cef9c93415" />
 <img width="396" height="454" alt="image" src="https://github.com/user-attachments/assets/49b27b61-03ec-4cd9-8378-e6758c196069" />
 <img width="784" height="562" alt="image" src="https://github.com/user-attachments/assets/9d76448a-fb63-458f-89b6-c64ad3bbd949" />
 <img width="800" height="517" alt="image" src="https://github.com/user-attachments/assets/f04b42f9-3b55-4758-8bdc-6b7bb73ba0b9" />
